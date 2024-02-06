@@ -1,7 +1,5 @@
 ##     [[START]]
 
- * [Welcome](https://github.com/napolitanodst/Apprenticeship-log/wiki/1.-WELCOME)
-
 ## [[LOG]]
 ### January:
 * [09/01/24](https://github.com/napolitanodst/Apprenticeship-log/wiki/09-01-2024)
