@@ -4,7 +4,7 @@ Welcome to the diana wiki!
  * [Welcome](https://github.com/napolitanodst/Apprenticeship-log/wiki/1.-WELCOME)
 
 ## [[LOG]]
-### January :
+### January:
 * [09/01/24](https://github.com/napolitanodst/Apprenticeship-log/wiki/09-01-2024)
 * [10/01/24](https://github.com/napolitanodst/Apprenticeship-log/wiki/10-01-2024)
 * [11/01/24](https://github.com/napolitanodst/Apprenticeship-log/wiki/11-01-2024)
