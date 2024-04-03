@@ -9,3 +9,5 @@
    I reformulated the dataset by removing duplicate molecules but keeping only the first occurrence, resulting in a total of **1019 rows × 3 columns**.
 5. When I calculated the average, I replaced the values within the dataset with the calculated averages, resulting in only one molecule (for those 
    repeated) with its corresponding average, plus the rest of the molecules that were not repeated.
+
+[COLAB](https://colab.research.google.com/drive/1CXSfYDfbYyws6pixfvxGvl36ivO6Ot4H?usp=sharing)
