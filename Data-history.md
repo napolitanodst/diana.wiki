@@ -7,3 +7,5 @@
    I'll search within the "Molecule ChEMBL ID" column for all molecules that are repeated more than once, resulting in a total of **28** molecule.
 4. Since for each identical molecule, there is a different standard value, I calculated the average for each repeated molecule.
    I reformulated the dataset by removing duplicate molecules but keeping only the first occurrence, resulting in a total of **1019 rows × 3 columns**.
+5. When I calculated the average, I replaced the values within the dataset with the calculated averages, resulting in only one molecule (for those 
+   repeated) with its corresponding average, plus the rest of the molecules that were not repeated.
